@@ -108,6 +108,11 @@ The research demonstrates the potential of combining deep learning, explainable 
 
 MobileNetV2 demonstrated stronger classification performance than the Custom CNN in the reported experiments, while TensorFlow Lite conversion provided a pathway towards resource-efficient deployment.
 
+## 📚 Project Documentation
+
+- [Research Methodology](docs/methodology.md)
+- [Results and Performance Analysis](docs/results.md)
+
 ## Researcher
 
 **Thennarasi D.**
